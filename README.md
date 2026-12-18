@@ -30,6 +30,8 @@ Custom repositories aren't reviewed by the Dalamud team. Only add repositories y
 | [Leve Mammet](https://github.com/RancourousIvory/LeveMammet) | Your leve plan and allowances in a small widget. |
 | [Tome Mammet](https://github.com/RancourousIvory/TomeMammet) | A Poetics shopping list for leveling: the fewest pieces that gear every job you're leveling. |
 | [Bozja Mammet](https://github.com/RancourousIvory/BozjaMammet) | Your Save the Queen guide: what to do now, and everything left to collect. |
+| [Carnivale Mammet](https://github.com/RancourousIvory/CarnivaleMammet) | This week's Masked Carnivale targets and how to clear them. |
+| [Quest Mammet](https://github.com/RancourousIvory/QuestMammet) | Clear every map of quest icons. |
 <!-- plugins:end -->
 
 More plugins are on the way and will appear in the installer as they're released.
