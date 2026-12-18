@@ -1,0 +1,14 @@
+# One repository name per line, in the order they're listed in repo.json.
+# Plugins that haven't released yet (no repo.json on main) are skipped until they do.
+IslandMammet
+CurrencyMammet
+SocietyMammet
+MapMammet
+LeveMammet
+TomeMammet
+BozjaMammet
+CarnivaleMammet
+ChocoboMammet
+EvercoldMammet
+QuestMammet
+FadedCopyCheck

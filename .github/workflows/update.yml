@@ -1,0 +1,43 @@
+# Rebuilds repo.json from each plugin's own repo.json, so a plugin release shows up
+# here without touching this repository.
+name: Update
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [plugins.txt, merge.py, .github/workflows/update.yml]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Merge
+        run: python3 merge.py
+
+      - name: Commit if changed
+        run: |
+          git add repo.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update repo.json'
+          git push origin main
+
+      # GitHub turns off schedules in public repositories after 60 days without activity.
+      - name: Keep the schedule on
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/enable"
