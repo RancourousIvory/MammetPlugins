@@ -28,6 +28,7 @@ Custom repositories aren't reviewed by the Dalamud team. Only add repositories y
 | [Society Mammet](https://github.com/RancourousIvory/SocietyMammet) | Plans your allied society dailies: which to do, in what order, on which class. |
 | [Map Mammet](https://github.com/RancourousIvory/MapMammet) | A more versatile in-game map. |
 | [Leve Mammet](https://github.com/RancourousIvory/LeveMammet) | Your leve plan and allowances in a small widget. |
+| [Tome Mammet](https://github.com/RancourousIvory/TomeMammet) | A Poetics shopping list for leveling: the fewest pieces that gear every job you're leveling. |
 <!-- plugins:end -->
 
 More plugins are on the way and will appear in the installer as they're released.

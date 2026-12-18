@@ -3,7 +3,7 @@
     "Author": "RancourousIvory",
     "Name": "Island Mammet",
     "InternalName": "IslandMammet",
-    "AssemblyVersion": "0.1.1.0",
+    "AssemblyVersion": "0.1.1.1",
     "Description": "Tracks the island pasture (leavings collected, animals under care), cropland (produce collected, plots under care), granary expeditions (collected and next one set) and the workshop agenda (next week's rotation set). Reminds you on login and when you enter the island until each is done for the current island day.\n\nPlans the workshop agenda for this week and next from the game's own popularity and supply data, or from an imported Squawkbot post, and lists the materials each plan needs. The rank-up list shows upgrades, buildings, landmarks and tools with storehouse counts and an estimated rank-up time.\n\nOptional and off by default: it can fill empty agenda days from the plan when you click. That sends scheduling requests to the game server; everything else only reads.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/RancourousIvory/IslandMammet",
@@ -22,12 +22,12 @@
     "LoadPriority": 0,
     "Punchline": "Island Sanctuary reminders, workshop planner and rank-up list.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.1/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797606430
+    "LastUpdate": 1797611719
   },
   {
     "Author": "RancourousIvory",
@@ -147,5 +147,34 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1797610578
+  },
+  {
+    "Author": "RancourousIvory",
+    "Name": "Tome Mammet",
+    "InternalName": "TomeMammet",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Reads the Poetics vendors from the game data and the gear you already own (equipped, armoury chest, bags, saddlebags and, through Allagan Tools, retainers), then plans which Poetics pieces to buy so every job you're leveling has gear at levels 50, 60, 70, 80 and 90. Pieces are planned per role group, not per job, and anything you already own at the same item level or better counts.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/RancourousIvory/TomeMammet",
+    "Tags": [
+      "tomestones",
+      "poetics",
+      "gear",
+      "leveling",
+      "planner"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "A Poetics shopping list for leveling: the fewest pieces that gear every job you're leveling.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/TomeMammet/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/TomeMammet/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/TomeMammet/releases/download/v0.1.0.0/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797611538
   }
 ]
