@@ -1,4 +1,4 @@
-# Rebuilds repo.json from each plugin's own repo.json, so a plugin release shows up
+# Rebuilds repo.json and the README's plugin table from each plugin's own repo.json, so a plugin release shows up
 # here without touching this repository.
 name: Update
 
@@ -31,11 +31,11 @@ jobs:
 
       - name: Commit if changed
         run: |
-          git add repo.json
+          git add repo.json README.md
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update repo.json'
+          git commit -m 'Update plugin list'
           git push origin main
 
       # GitHub turns off schedules in public repositories after 60 days without activity.
