@@ -3,7 +3,7 @@
     "Author": "RancourousIvory",
     "Name": "Island Mammet",
     "InternalName": "IslandMammet",
-    "AssemblyVersion": "0.1.1.2",
+    "AssemblyVersion": "0.1.1.3",
     "Description": "Tracks the island pasture (leavings collected, animals under care), cropland (produce collected, plots under care), granary expeditions (collected and next one set) and the workshop agenda (next week's rotation set). Reminds you on login and when you enter the island until each is done for the current island day.\n\nPlans the workshop agenda for this week and next from the game's own popularity and supply data, or from an imported Squawkbot post, and lists the materials each plan needs. The rank-up list shows upgrades, buildings, landmarks and tools with storehouse counts and an estimated rank-up time.\n\nOptional and off by default: it can fill empty agenda days from the plan when you click. That sends scheduling requests to the game server; everything else only reads.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/RancourousIvory/IslandMammet",
@@ -22,12 +22,12 @@
     "LoadPriority": 0,
     "Punchline": "Island Sanctuary reminders, workshop planner and rank-up list.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.2/latest.zip",
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/IslandMammet/releases/download/v0.1.1.3/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797614231
+    "LastUpdate": 1797628120
   },
   {
     "Author": "RancourousIvory",
@@ -237,6 +237,35 @@
   },
   {
     "Author": "RancourousIvory",
+    "Name": "Chocobo Mammet",
+    "InternalName": "ChocoboMammet",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "A Gold Saucer chocobo racing companion for Final Fantasy XIV. It tracks all twelve chocobo racing achievements with your race and win counts, reads your racing chocobo and works out its rating and how close it is to Training Day and the Chocobo Challenge, reads the registrations and covering permissions in your bags, and tells you the next step toward a pedigree 9 chocobo.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/RancourousIvory/ChocoboMammet",
+    "Tags": [
+      "chocobo",
+      "racing",
+      "breeding",
+      "gold saucer",
+      "achievements"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Every chocobo racing achievement, tracked: races, wins, pedigree, rating and the next breeding step.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/ChocoboMammet/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/ChocoboMammet/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/ChocoboMammet/releases/download/v0.1.0.0/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797628124
+  },
+  {
+    "Author": "RancourousIvory",
     "Name": "Evercold Mammet",
     "InternalName": "EvercoldMammet",
     "AssemblyVersion": "0.1.0.0",
@@ -291,5 +320,34 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1797614174
+  },
+  {
+    "Author": "RancourousIvory",
+    "Name": "Faded Copy Check",
+    "InternalName": "FadedCopyCheck",
+    "AssemblyVersion": "0.4.0.0",
+    "Description": "Adds a line to every faded copy's tooltip saying whether you've already learned the orchestrion roll it makes. Copies that can make more than one roll list each one. Below that it shows the recipe and where your materials are.\n\n/fadedcopy opens a shopping list: which unlearned rolls your copies can make, the blank rolls and inks that takes, and which copies are spare.\n\nSaddlebag and retainer counts need the Allagan Tools plugin; without it only your bags (and the saddlebag once opened) are counted. English game clients only for now.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/RancourousIvory/FadedCopyCheck",
+    "Tags": [
+      "orchestrion",
+      "faded copy",
+      "tooltip",
+      "collection",
+      "shopping list"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Know if you already have the song before you craft the roll.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/FadedCopyCheck/releases/download/v0.4.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/FadedCopyCheck/releases/download/v0.4.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/FadedCopyCheck/releases/download/v0.4.0.0/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797628126
   }
 ]

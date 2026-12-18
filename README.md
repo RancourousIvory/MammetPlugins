@@ -31,8 +31,10 @@ Custom repositories aren't reviewed by the Dalamud team. Only add repositories y
 | [Tome Mammet](https://github.com/RancourousIvory/TomeMammet) | A Poetics shopping list for leveling: the fewest pieces that gear every job you're leveling. |
 | [Bozja Mammet](https://github.com/RancourousIvory/BozjaMammet) | Your Save the Queen guide: what to do now, and everything left to collect. |
 | [Carnivale Mammet](https://github.com/RancourousIvory/CarnivaleMammet) | This week's Masked Carnivale targets and how to clear them. |
+| [Chocobo Mammet](https://github.com/RancourousIvory/ChocoboMammet) | Every chocobo racing achievement, tracked: races, wins, pedigree, rating and the next breeding step. |
 | [Evercold Mammet](https://github.com/RancourousIvory/EvercoldMammet) | Get ready for Evercold: what to finish, spend and stock before 8.0. |
 | [Quest Mammet](https://github.com/RancourousIvory/QuestMammet) | Clear every map of quest icons. |
+| [Faded Copy Check](https://github.com/RancourousIvory/FadedCopyCheck) | Know if you already have the song before you craft the roll. |
 <!-- plugins:end -->
 
 More plugins are on the way and will appear in the installer as they're released.
