@@ -30,6 +30,7 @@ Custom repositories aren't reviewed by the Dalamud team. Only add repositories y
 | [Leve Mammet](https://github.com/RancourousIvory/LeveMammet) | Your leve plan and allowances in a small widget. |
 | [Tome Mammet](https://github.com/RancourousIvory/TomeMammet) | A Poetics shopping list for leveling: the fewest pieces that gear every job you're leveling. |
 | [Bozja Mammet](https://github.com/RancourousIvory/BozjaMammet) | Your Save the Queen guide: what to do now, and everything left to collect. |
+| [Cosmic Mammet](https://github.com/RancourousIvory/CosmicMammet) | Cosmic Exploration from your first visit to every tool and achievement. |
 | [Carnivale Mammet](https://github.com/RancourousIvory/CarnivaleMammet) | This week's Masked Carnivale targets and how to clear them. |
 | [Chocobo Mammet](https://github.com/RancourousIvory/ChocoboMammet) | Every chocobo racing achievement, tracked: races, wins, pedigree, rating and the next breeding step. |
 | [Evercold Mammet](https://github.com/RancourousIvory/EvercoldMammet) | Get ready for Evercold: what to finish, spend and stock before 8.0. |
