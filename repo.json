@@ -119,7 +119,7 @@
     "Author": "RancourousIvory",
     "Name": "Leve Mammet",
     "InternalName": "LeveMammet",
-    "AssemblyVersion": "0.1.0.11",
+    "AssemblyVersion": "0.1.0.12",
     "Description": "Shows leve allowances, the time to the next three, and which phase of the leve achievement plan you're on (unique battlecraft, company leves, every tradecraft and fieldcraft leve per class, ten (L) leves per class, then Payroll), worked out from the leves the game says you've finished.\n\nAlso picks today's leves with gil and a buy list, orders tradecraft leves to clear out materials you hold (or a list of items you want used first), adds a leve line to item tooltips, and exports crafting lists for Teamcraft, Artisan and Allagan Tools.\n\nNetwork use: market prices for your data center and home world are downloaded from Universalis.\n\nOptional, off by default: update a list in Allagan Tools of leve materials you no longer need. This unloads Allagan Tools for a moment and edits its config file.\n\nEnglish game clients only for now.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/RancourousIvory/LeveMammet",
@@ -141,13 +141,13 @@
     "LoadPriority": 0,
     "Punchline": "Your leve plan and allowances in a small widget.",
     "AcceptsFeedback": true,
-    "Changelog": "- Settings now lists every data center. Primal, Crystal, Dynamis, Gaia, Mana, Meteor and Light were missing.\n- \"Home world\" now lists only the chosen data center's own worlds. Before, it listed the whole region's.\n- If you picked Aether, Chaos or Elemental because yours was missing, choose your data center in Settings. Your prices then come from the right one.",
-    "DownloadLinkInstall": "https://github.com/RancourousIvory/LeveMammet/releases/download/v0.1.0.11/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/RancourousIvory/LeveMammet/releases/download/v0.1.0.11/latest.zip",
-    "DownloadLinkTesting": "https://github.com/RancourousIvory/LeveMammet/releases/download/v0.1.0.11/latest.zip",
+    "Changelog": "- Leve Mammet now works with Music Mammet (0.6.0.0 or later). Inks and blank rolls for the orchestrion rolls your faded copies can make are set aside, and so are the materials to craft the ones you're missing.\n- Leves no longer use up what's set aside. Those inks don't count as ready to hand in, and the buy and crafting lists get their own.\n- Materials for any roll you haven't learned are no longer listed as \"no longer used\", and their tooltip says how many your rolls take.\n- You can turn this off on the Materials tab. Without Music Mammet nothing changes.",
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/LeveMammet/releases/download/v0.1.0.12/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/LeveMammet/releases/download/v0.1.0.12/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/LeveMammet/releases/download/v0.1.0.12/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798745395
+    "LastUpdate": 1798748038
   },
   {
     "Author": "RancourousIvory",
@@ -357,8 +357,8 @@
     "Author": "RancourousIvory",
     "Name": "Music Mammet",
     "InternalName": "MusicMammet",
-    "AssemblyVersion": "0.5.0.0",
-    "Description": "Adds a line to every faded copy's tooltip saying whether you've already learned the orchestrion roll it makes. Copies that can make more than one roll list each one. Below that it shows the recipe and where your materials are.\n\n/musicmammet opens a shopping list: which unlearned rolls your copies can make, the blank rolls and inks that takes, and which copies are spare.\n\nSaddlebag and retainer counts need the Allagan Tools plugin; without it only your bags (and the saddlebag once opened) are counted. English game clients only for now. Previously called Faded Copy Check.",
+    "AssemblyVersion": "0.6.0.0",
+    "Description": "Adds a line to every faded copy's tooltip saying whether you've already learned the orchestrion roll it makes. Copies that can make more than one roll list each one. Below that it shows the recipe and where your materials are.\n\n/musicmammet opens a shopping list: which unlearned rolls your copies can make, the blank rolls and inks that takes, and which copies are spare. A second tab totals the inks and blank rolls for every roll you haven't learned. Leve Mammet can set those materials aside so its plan doesn't use them up.\n\nSaddlebag and retainer counts need the Allagan Tools plugin; without it only your bags (and the saddlebag once opened) are counted. English game clients only for now. Previously called Faded Copy Check.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/RancourousIvory/MusicMammet",
     "Tags": [
@@ -375,13 +375,13 @@
     "LoadPriority": 0,
     "Punchline": "Know if you already have the song before you craft the roll.",
     "AcceptsFeedback": true,
-    "Changelog": "- Faded Copy Check is now called Music Mammet.\n- Dalamud treats the new name as a new plugin. If you had Faded Copy Check, uninstall it so its tooltip lines don't show twice.\n- Your settings and remembered retainer names come over the first time Music Mammet starts.\n- New command: /musicmammet. /fadedcopy still works.",
-    "DownloadLinkInstall": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.5.0.0/latest.zip",
+    "Changelog": "- New tab, \"Inks for every roll\": how many of each ink and blank roll you need for every roll you haven't learned, even without the faded copy. What the copies you hold take is shown next to it.\n- Music Mammet now tells Leve Mammet which inks and blank rolls you need, so its leves don't use them up. This needs Leve Mammet 0.1.0.12 or later.",
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.6.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.6.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.6.0.0/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798747591
+    "LastUpdate": 1798748035
   },
   {
     "Author": "RancourousIvory",
