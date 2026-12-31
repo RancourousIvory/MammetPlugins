@@ -357,8 +357,8 @@
     "Author": "RancourousIvory",
     "Name": "Music Mammet",
     "InternalName": "MusicMammet",
-    "AssemblyVersion": "0.8.0.0",
-    "Description": "Adds a line to every faded copy's tooltip saying whether you've already learned the orchestrion roll it makes. Copies that can make more than one roll list each one. Below that it shows the recipe and where your materials are.\n\n/musicmammet opens a shopping list: which unlearned rolls your copies can make, the blank rolls and inks that takes, and which copies are spare. Another tab lists every orchestrion roll you haven't learned with its market board price (from Universalis) and what buying them all costs. A third totals the inks and blank rolls for every roll you haven't learned. A button turns either list of rolls into an Allagan Tools craft list that tracks what you still need. Leve Mammet can set those materials aside so its plan doesn't use them up.\n\nSaddlebag and retainer counts need the Allagan Tools plugin; without it only your bags (and the saddlebag once opened) are counted. English game clients only for now. Previously called Faded Copy Check.",
+    "AssemblyVersion": "0.9.0.0",
+    "Description": "Adds a line to every faded copy's tooltip saying whether you've already learned the orchestrion roll it makes. Copies that can make more than one roll list each one. Below that it shows the recipe and where your materials are.\n\n/musicmammet opens a shopping list: which unlearned rolls your copies can make, the blank rolls and inks that takes, and which copies are spare. Another tab lists every orchestrion roll you haven't learned with its market board price (from Universalis) and what buying them all costs, and one lists the NPC vendors to visit for the rolls sold for gil. Another totals the inks and blank rolls for every roll you haven't learned. A button turns either list of rolls into an Allagan Tools craft list that tracks what you still need. Leve Mammet can set those materials aside so its plan doesn't use them up.\n\nSaddlebag and retainer counts need the Allagan Tools plugin; without it only your bags (and the saddlebag once opened) are counted. English game clients only for now. Previously called Faded Copy Check.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/RancourousIvory/MusicMammet",
     "Tags": [
@@ -376,13 +376,13 @@
     "LoadPriority": 0,
     "Punchline": "Know if you already have the song before you craft the roll.",
     "AcceptsFeedback": true,
-    "Changelog": "- New button, \"Make Allagan Tools list\": makes a craft list in Allagan Tools that tracks the faded copies, blank rolls, inks and materials you still need, counting your bags and retainers as you gather.\n- On the \"Inks for every roll\" tab it covers every roll you haven't learned. On the \"Shopping list\" tab it covers only the rolls your copies can make now.\n- Rolls you already hold are left out. This needs the Allagan Tools plugin.",
-    "DownloadLinkInstall": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.8.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.8.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.8.0.0/latest.zip",
+    "Changelog": "- New tab, \"Roll vendors\": which NPCs to visit for the rolls you're missing, where they stand (with a button to show them on the map), what to buy from each, and the total in gil.\n- Each roll is listed once, in as few stops as possible. Other vendors with the same rolls are named too.\n- Rolls you already hold are left out. A note says when a roll is cheaper on the market board.\n- Rolls only sold during a seasonal event are listed separately and aren't in the total, unless that event is on. The note on \"Rolls to buy\" now says so too.",
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.9.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.9.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.9.0.0/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798748966
+    "LastUpdate": 1798750155
   },
   {
     "Author": "RancourousIvory",
