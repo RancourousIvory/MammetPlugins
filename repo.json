@@ -355,12 +355,12 @@
   },
   {
     "Author": "RancourousIvory",
-    "Name": "Faded Copy Check",
-    "InternalName": "FadedCopyCheck",
-    "AssemblyVersion": "0.4.0.0",
-    "Description": "Adds a line to every faded copy's tooltip saying whether you've already learned the orchestrion roll it makes. Copies that can make more than one roll list each one. Below that it shows the recipe and where your materials are.\n\n/fadedcopy opens a shopping list: which unlearned rolls your copies can make, the blank rolls and inks that takes, and which copies are spare.\n\nSaddlebag and retainer counts need the Allagan Tools plugin; without it only your bags (and the saddlebag once opened) are counted. English game clients only for now.",
+    "Name": "Music Mammet",
+    "InternalName": "MusicMammet",
+    "AssemblyVersion": "0.5.0.0",
+    "Description": "Adds a line to every faded copy's tooltip saying whether you've already learned the orchestrion roll it makes. Copies that can make more than one roll list each one. Below that it shows the recipe and where your materials are.\n\n/musicmammet opens a shopping list: which unlearned rolls your copies can make, the blank rolls and inks that takes, and which copies are spare.\n\nSaddlebag and retainer counts need the Allagan Tools plugin; without it only your bags (and the saddlebag once opened) are counted. English game clients only for now. Previously called Faded Copy Check.",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/RancourousIvory/FadedCopyCheck",
+    "RepoUrl": "https://github.com/RancourousIvory/MusicMammet",
     "Tags": [
       "orchestrion",
       "faded copy",
@@ -375,12 +375,13 @@
     "LoadPriority": 0,
     "Punchline": "Know if you already have the song before you craft the roll.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/RancourousIvory/FadedCopyCheck/releases/download/v0.4.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/RancourousIvory/FadedCopyCheck/releases/download/v0.4.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/RancourousIvory/FadedCopyCheck/releases/download/v0.4.0.0/latest.zip",
+    "Changelog": "- Faded Copy Check is now called Music Mammet.\n- Dalamud treats the new name as a new plugin. If you had Faded Copy Check, uninstall it so its tooltip lines don't show twice.\n- Your settings and remembered retainer names come over the first time Music Mammet starts.\n- New command: /musicmammet. /fadedcopy still works.",
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.5.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.5.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/MusicMammet/releases/download/v0.5.0.0/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797628126
+    "LastUpdate": 1798747591
   },
   {
     "Author": "RancourousIvory",

@@ -35,7 +35,7 @@ Custom repositories aren't reviewed by the Dalamud team. Only add repositories y
 | [Chocobo Mammet](https://github.com/RancourousIvory/ChocoboMammet) | Every chocobo racing achievement, tracked: races, wins, pedigree, rating and the next breeding step. |
 | [Evercold Mammet](https://github.com/RancourousIvory/EvercoldMammet) | Get ready for Evercold: what to finish, spend and stock before 8.0. |
 | [Quest Mammet](https://github.com/RancourousIvory/QuestMammet) | Clear every map of quest icons. |
-| [Faded Copy Check](https://github.com/RancourousIvory/FadedCopyCheck) | Know if you already have the song before you craft the roll. |
+| [Music Mammet](https://github.com/RancourousIvory/MusicMammet) | Know if you already have the song before you craft the roll. |
 | [Grand Mammet](https://github.com/RancourousIvory/GrandMammet) | Every Grand Company achievement as a plan, and when to switch company. |
 <!-- plugins:end -->
 
