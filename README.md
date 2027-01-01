@@ -37,6 +37,7 @@ Custom repositories aren't reviewed by the Dalamud team. Only add repositories y
 | [Quest Mammet](https://github.com/RancourousIvory/QuestMammet) | Clear every map of quest icons. |
 | [Music Mammet](https://github.com/RancourousIvory/MusicMammet) | Know if you already have the song before you craft the roll. |
 | [Grand Mammet](https://github.com/RancourousIvory/GrandMammet) | Every Grand Company achievement as a plan, and when to switch company. |
+| [Retainer Mammet](https://github.com/RancourousIvory/RetainerMammet) | Gear your retainers for the venture yield you want. |
 <!-- plugins:end -->
 
 More plugins are on the way and will appear in the installer as they're released.

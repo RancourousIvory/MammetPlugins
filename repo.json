@@ -417,5 +417,37 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1797783050
+  },
+  {
+    "Author": "RancourousIvory",
+    "Name": "Retainer Mammet",
+    "InternalName": "RetainerMammet",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Shows what each retainer brings back from ventures now and what it takes to reach the next yields, such as 40 ore or 15 hides. Pick a target for each retainer and it works out the cheapest way there: spare pieces you already have, scrip gear, crafted gear, materia and overmelds. It says so when a yield can't be reached with the gear in the game.\n\nOne button makes an Artisan crafting list for a retainer or for all of them, parts included. A second tab adds up the scrips and materia to get ready. Breakpoints come from the game's own data.\n\nA retainer's gear is read when you open that retainer at a summoning bell. With Allagan Tools installed, gear it already knows is used right away, and spare pieces in your retainers' bags count too. English game clients only for now.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/RancourousIvory/RetainerMammet",
+    "Tags": [
+      "retainer",
+      "venture",
+      "gear",
+      "materia",
+      "overmeld",
+      "perception",
+      "artisan"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Gear your retainers for the venture yield you want.",
+    "AcceptsFeedback": true,
+    "Changelog": "First release.\n\n- See what each retainer brings back from ventures now and what every higher yield needs.\n- Pick a target yield and item for each retainer. Until you do, miners and botanists aim for 40, fishers for 12 and combat retainers for 15.\n- Get the cheapest way there: spare pieces you have, scrip gear, crafted gear, materia and overmelds. Yields that can't be reached with today's gear say so.\n- Make an Artisan crafting list for one retainer or all of them, parts included.\n- See the scrips, materia and crafting materials to get ready, next to what you have.",
+    "DownloadLinkInstall": "https://github.com/RancourousIvory/RetainerMammet/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/RancourousIvory/RetainerMammet/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/RancourousIvory/RetainerMammet/releases/download/v0.1.0.0/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798769013
   }
 ]
